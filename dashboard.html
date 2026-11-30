@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - InvoicePro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Invoice<span>Pro</span></div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="create-invoice.html">Create Invoice</a></li>
+                <li><a href="invoices.html">Invoices</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+        <h1>Dashboard</h1>
+        <p>Welcome to your Invoice Management Dashboard.</p>
+
+        <div class="dashboard-cards">
+
+            <div class="dash-card">
+                <h3>Total Invoices</h3>
+                <h2>120</h2>
+                <p>All generated invoices</p>
+            </div>
+
+            <div class="dash-card">
+                <h3>Paid Invoices</h3>
+                <h2>85</h2>
+                <p>Successfully paid</p>
+            </div>
+
+            <div class="dash-card">
+                <h3>Pending Invoices</h3>
+                <h2>35</h2>
+                <p>Payment awaiting</p>
+            </div>
+
+            <div class="dash-card">
+                <h3>Total Revenue</h3>
+                <h2>₹2,50,000</h2>
+                <p>Total invoice amount</p>
+            </div>
+
+        </div>
+
+        <!-- Recent Invoices -->
+        <div class="recent-invoices">
+            <h2>Recent Invoices</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Invoice ID</th>
+                        <th>Customer</th>
+                        <th>Date</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>INV-001</td>
+                        <td>Rahul Sharma</td>
+                        <td>20 Nov 2026</td>
+                        <td>₹15,000</td>
+                        <td><span class="paid">Paid</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>INV-002</td>
+                        <td>Priya Verma</td>
+                        <td>21 Nov 2026</td>
+                        <td>₹8,500</td>
+                        <td><span class="pending">Pending</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>INV-003</td>
+                        <td>Aman Gupta</td>
+                        <td>22 Nov 2026</td>
+                        <td>₹12,000</td>
+                        <td><span class="paid">Paid</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 InvoicePro. All Rights Reserved.</p>
+        <p>Invoice Management System - CS306 Mini Project</p>
+    </footer>
+
+</body>
+</html>

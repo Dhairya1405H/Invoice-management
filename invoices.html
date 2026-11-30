@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Invoices - InvoicePro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Invoice<span>Pro</span></div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="create-invoice.html">Create Invoice</a></li>
+                <li><a href="invoices.html" class="active">Invoices</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="invoices-section">
+
+        <div class="invoice-heading">
+            <div>
+                <h1>Manage Invoices</h1>
+                <p>View and manage all your invoices in one place.</p>
+            </div>
+
+            <a href="create-invoice.html" class="btn">
+                + Create Invoice
+            </a>
+        </div>
+
+        <!-- Invoice Statistics -->
+        <div class="invoice-stats">
+
+            <div class="stat-card">
+                <h3>Total Invoices</h3>
+                <h2 id="totalInvoices">120</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Paid</h3>
+                <h2 id="paidInvoices">85</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <h2 id="pendingInvoices">35</h2>
+            </div>
+
+        </div>
+
+        <!-- Invoice Table -->
+        <div class="invoice-table-container">
+
+            <h2>All Invoices</h2>
+
+            <table class="invoice-table">
+                <thead>
+                    <tr>
+                        <th>Invoice ID</th>
+                        <th>Customer Name</th>
+                        <th>Date</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="invoiceTableBody">
+
+                    <tr>
+                        <td>INV-001</td>
+                        <td>Rahul Sharma</td>
+                        <td>20 Nov 2026</td>
+                        <td>₹15,000</td>
+                        <td><span class="paid">Paid</span></td>
+                        <td><a href="#" class="view-btn">View</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>INV-002</td>
+                        <td>Priya Verma</td>
+                        <td>21 Nov 2026</td>
+                        <td>₹8,500</td>
+                        <td><span class="pending">Pending</span></td>
+                        <td><a href="#" class="view-btn">View</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>INV-003</td>
+                        <td>Aman Gupta</td>
+                        <td>22 Nov 2026</td>
+                        <td>₹12,000</td>
+                        <td><span class="paid">Paid</span></td>
+                        <td><a href="#" class="view-btn">View</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>INV-004</td>
+                        <td>Neha Singh</td>
+                        <td>23 Nov 2026</td>
+                        <td>₹20,000</td>
+                        <td><span class="pending">Pending</span></td>
+                        <td><a href="#" class="view-btn">View</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>INV-005</td>
+                        <td>Rohit Patel</td>
+                        <td>23 Nov 2026</td>
+                        <td>₹10,500</td>
+                        <td><span class="paid">Paid</span></td>
+                        <td><a href="#" class="view-btn">View</a></td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 InvoicePro. All Rights Reserved.</p>
+        <p>Invoice Management System - CS306 Mini Project</p>
+    </footer>
+
+    <script src="css/js/script.js"></script>
+
+</body>
+</html>

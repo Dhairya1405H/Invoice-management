@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Details - InvoicePro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Invoice<span>Pro</span></div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="create-invoice.html">Create Invoice</a></li>
+                <li><a href="invoices.html" class="active">Invoices</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="invoice-section">
+        <h1>Invoice Details</h1>
+        <p class="invoice-subtitle">Complete information about your invoice.</p>
+
+        <div class="invoice-form" id="invoiceDetails">
+            <p>Loading invoice details...</p>
+        </div>
+
+        <div class="invoice-buttons">
+            <button class="save-btn" onclick="window.print()">Print Invoice</button>
+            <a href="invoices.html" class="reset-btn">Back to Invoices</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 InvoicePro. All Rights Reserved.</p>
+        <p>Invoice Management System - CS306 Mini Project</p>
+    </footer>
+
+    <script src="css/js/script.js"></script>
+</body>
+</html>
